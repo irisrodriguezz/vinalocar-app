@@ -6,7 +6,7 @@ Fuente: apartado 8 y Anexo E del documento de la Fase 4A. Referencia: requisitos
 
 > **Cumplidos 0 / 19 · Parciales 0 · Pendientes 19 · Requieren corrección 0**
 >
-> Última actualización: [fecha]
+> Última actualización: 28/11/2026
 
 ## Estados
 
