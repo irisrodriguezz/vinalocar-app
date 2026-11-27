@@ -7,6 +7,9 @@
 | Archivo | Contenido |
 |---|---|
 | [plan-seguimiento.md](plan-seguimiento.md) | Resumen del plan y mapa de documentos |
+| [plan-ejecucion.md](plan-ejecucion.md) | Resumen del plan de ejecución | — |
+| [cronograma.md](cronograma.md) | Cronograma e hitos (con Gantt en `gantt/`) | — |
+| [recursos.md](recursos.md) | Inventario de herramientas, cuentas y servicios |
 | [fase4a-seguimiento.pdf](fase4a-seguimiento.pdf) | Documento entregado de la Fase 4A |
 | [seguimiento.md](seguimiento.md) | Revisión semanal y registro por hito |
 | [indicadores.md](indicadores.md) | Indicadores IND-xx y registro de mediciones |
