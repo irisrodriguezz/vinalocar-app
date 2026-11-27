@@ -21,8 +21,6 @@ Las incidencias y los cambios se gestionan como Issues de GitHub (plantillas en 
 
 ## Documentación técnica (Fase 3)
 
-> Ajusta los nombres de archivo si los tuyos difieren.
-
 | Archivo | Contenido | Tarea |
 |---|---|---|
 | reglas-negocio.md | Fórmula de cuota, rangos y ciclo de vida de estados | B.01 |
