@@ -1,0 +1,190 @@
+/* 1) Tipografía Inter en local (funciona sin conexión) */
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* 2) Variables de la guía de estilo */
+:root {
+  /* Marca */
+  --vc-marca: #E8611A;
+  --vc-primario: #C2410C;
+  --vc-hover: #9A3412;
+  --vc-pressed: #7C2D12;
+  --vc-secundario: #FDEDE4;
+  /* Neutros */
+  --vc-fondo: #F5F5F5;
+  --vc-texto: #1E2A3B;
+  --vc-texto-75: #4B5563;
+  --vc-placeholder: #6B7280;
+  --vc-bordes: #E5E7EB;
+  --vc-disabled: #F3F4F6;
+  --vc-disabled-texto: #9CA3AF;
+
+  /* 3) Las variables de Bootstrap que provienen de los valores de la guía */
+  --bs-primary: var(--vc-primario);
+  --bs-primary-rgb: 194, 65, 12;
+  --bs-primary-bg-subtle: var(--vc-secundario);
+  --bs-body-font-family: "Inter", system-ui, sans-serif;
+  --bs-body-color: var(--vc-texto);
+  --bs-body-color-rgb: 30, 42, 59;
+  --bs-secondary-color: var(--vc-texto-75);
+  --bs-tertiary-bg: var(--vc-fondo);
+  --bs-tertiary-bg-rgb: 245, 245, 245;
+  --bs-border-color: var(--vc-bordes);
+  --bs-danger-bg-subtle: #FEE2E2;
+  --bs-link-color: var(--vc-primario);
+  --bs-link-color-rgb: 194, 65, 12;
+  --bs-link-hover-color: var(--vc-hover);
+  --bs-link-hover-color-rgb: 154, 52, 18;
+}
+
+/* 4) Escala tipográfica: 48 / 32 / 20 px en escritorio, menor en móvil */
+h1, .h1 { font-size: clamp(2rem, 5vw, 3rem); }
+h2, .h2 { font-size: clamp(1.5rem, 3.5vw, 2rem); }
+h3, .h3 { font-size: 1.25rem; }
+
+/* 5. Botones: Active, Hover, Pressed y Disabled */
+.btn-primary {
+  --bs-btn-bg: var(--vc-primario);
+  --bs-btn-border-color: var(--vc-primario);
+  --bs-btn-hover-bg: var(--vc-hover);
+  --bs-btn-hover-border-color: var(--vc-hover);
+  --bs-btn-active-bg: var(--vc-pressed);
+  --bs-btn-active-border-color: var(--vc-pressed);
+  --bs-btn-disabled-bg: var(--vc-disabled);
+  --bs-btn-disabled-border-color: var(--vc-disabled);
+  --bs-btn-disabled-color: var(--vc-disabled-texto);
+  --bs-btn-focus-shadow-rgb: 194, 65, 12;
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--vc-primario);
+  --bs-btn-border-color: var(--vc-primario);
+  --bs-btn-hover-bg: var(--vc-primario);
+  --bs-btn-hover-border-color: var(--vc-primario);
+  --bs-btn-active-bg: var(--vc-pressed);
+  --bs-btn-active-border-color: var(--vc-pressed);
+  --bs-btn-focus-shadow-rgb: 194, 65, 12;
+}
+
+/* 6) Formularios: placeholder, Focus y Disabled */
+.form-control::placeholder { color: var(--vc-placeholder); }
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  border-color: var(--vc-primario);
+  box-shadow: 0 0 0 .25rem rgba(194, 65, 12, .25);
+}
+.form-check-input { border-color: var(--vc-placeholder); }
+.form-check-input:checked {
+  background-color: var(--vc-primario);
+  border-color: var(--vc-primario);
+}
+.form-control:disabled,
+.form-select:disabled { background-color: var(--vc-disabled); }
+
+/* 7) Menú y paginación: página activa en color primario */
+.navbar {
+  --bs-navbar-color: var(--vc-texto-75);
+  --bs-navbar-hover-color: var(--vc-hover);
+  --bs-navbar-active-color: var(--vc-primario);
+}
+.pagination {
+  --bs-pagination-active-bg: var(--vc-primario);
+  --bs-pagination-active-border-color: var(--vc-primario);
+  --bs-pagination-focus-box-shadow: 0 0 0 .25rem rgba(194, 65, 12, .25);
+}
+
+/* 8) Estados de vehículo y reserva. Uso: class="badge estado-disponible" */
+.estado-disponible, .estado-aprobada { background-color: #CAEAC7; color: #166534; }
+.estado-reservado, .estado-pendiente { background-color: #FEF3C7; color: #92400E; }
+.estado-mantenimiento { background-color: #F3F4F6; color: #4B5563; }
+.estado-entregado, .estado-entregada { background-color: #DBEAFE; color: #1E40AF; }
+.estado-cancelada { background-color: #FEE2E2; color: #991B1B; }
+
+/* 9) Equivalente en hoja externa del estilo directo de index.html */
+.antetitulo {
+  color: #C2410C;
+  font-weight: 600;
+}
+
+/* 10) Hueco del calendario: reserva la altura para que la página no salte al cargarlo */
+.calendario { min-height: 22rem; }
+
+/* 11) Portada de inicio: en móvil la imagen va encima del buscador;
+       desde 992 px ocupa todo el fondo, como en el prototipo */
+.portada-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 22rem;
+  object-position: right center;
+}
+@media (min-width: 992px) {
+  .portada-img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    max-height: none;
+    aspect-ratio: auto;
+  }
+}
+
+/* 12) Reserva: miniaturas del carousel */
+.carousel-indicators .miniatura {
+  flex: 1 1 0;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border: 2px solid var(--vc-bordes);
+  border-radius: .5rem;
+  overflow: hidden;
+  text-indent: 0;
+  opacity: 1;
+}
+.carousel-indicators .miniatura.active { border-color: var(--vc-primario); }
+
+/* 13) Reserva: botones de plazo y kilómetros */
+.btn-opcion {
+  --bs-btn-color: var(--vc-texto);
+  --bs-btn-border-color: var(--vc-bordes);
+  --bs-btn-hover-color: var(--vc-hover);
+  --bs-btn-hover-bg: var(--vc-secundario);
+  --bs-btn-hover-border-color: var(--vc-primario);
+  --bs-btn-active-color: var(--vc-hover);
+  --bs-btn-active-bg: var(--vc-secundario);
+  --bs-btn-active-border-color: var(--vc-primario);
+  --bs-btn-focus-shadow-rgb: 194, 65, 12;
+  --bs-btn-padding-x: .5rem;
+}
+
+/* 14) Catálogo: pestañas de los filtros */
+.nav-pills {
+  --bs-nav-link-color: var(--vc-texto-75);
+  --bs-nav-link-hover-color: var(--vc-hover);
+  --bs-nav-pills-link-active-bg: var(--vc-primario);
+}
+
+/* 15) Cómo funciona: preguntas frecuentes */
+.accordion {
+  --bs-accordion-active-color: var(--vc-hover);
+  --bs-accordion-active-bg: var(--vc-secundario);
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 .25rem rgba(194, 65, 12, .25);
+}
+
+/* 16) Calendario de reserva */
+.tabla-calendario { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 2px; text-align: center; }
+.tabla-calendario th { font-size: .875rem; font-weight: 600; }
+.tabla-calendario td { height: 2.75rem; border-radius: .375rem; font-size: .875rem; line-height: 1.1; }
+.tabla-calendario .simbolo { display: block; font-size: .75rem; }
+.tabla-calendario .hoy { outline: 2px solid var(--vc-primario); font-weight: 700; }
+
+/* 17) Calendario: selección y resaltado */
+.tabla-calendario td[data-fecha] { cursor: not-allowed; }
+.tabla-calendario td.estado-disponible,
+.tabla-calendario td.estado-reservado { cursor: pointer; }
+.tabla-calendario .resaltado { background-color: var(--vc-secundario); color: var(--vc-hover); font-weight: 700; }
+.tabla-calendario .seleccionado { background-color: var(--vc-primario); color: #fff; font-weight: 700; }

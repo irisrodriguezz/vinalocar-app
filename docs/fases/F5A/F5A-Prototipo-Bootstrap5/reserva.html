@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserva: Volkswagen Polo | Vinalocar</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <a class="visually-hidden-focusable p-2" href="#contenido">Saltar al contenido</a>
+
+  <!-- MENÚ SUPERIOR -->
+
+  <header class="sticky-top bg-white shadow-sm">
+
+    <nav class="navbar navbar-expand-lg" aria-label="Menú principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="img/logo.svg" alt="Vinalocar, ir a inicio" width="184" height="50">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto me-lg-4 gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link active" href="catalogo.html">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="como-funciona.html">Cómo funciona</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+          <button class="btn btn-outline-primary my-2 my-lg-0" type="button"
+                  data-bs-toggle="modal" data-bs-target="#modalSesion">Iniciar sesión</button>
+        </div>
+        
+      </div>
+
+    </nav>
+
+  </header>
+
+  <!-- CONTENID DE LA PÁGINA -->
+
+  <main id="contenido" class="flex-grow-1">
+    <div class="bg-body-tertiary border-bottom">
+      <nav class="container py-2" aria-label="Ruta de navegación">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+          <li class="breadcrumb-item"><a href="catalogo.html">Catálogo</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Volkswagen Polo</li>
+        </ol>
+      </nav>
+    </div>
+
+    <div class="container py-4 py-lg-5">
+      <div class="row g-4 g-xl-5">
+
+        <!-- COLUMNA IZQUIERDA: DETALLE DEL VEHÍCULO -->
+
+        <div class="col-12 col-lg-7 col-xl-8">
+
+          <!-- Carousel de fotos del vehículo -->
+
+          <div id="carouselDetalle" class="carousel slide mb-4" data-bs-interval="false" aria-label="Fotos del Volkswagen Polo">
+            <div class="position-relative rounded-4 overflow-hidden border mb-2">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="ratio ratio-16x9"><img src="img/coches/polo-principal.jpg" class="object-fit-cover" alt="Vista frontal del Volkswagen Polo"></div>
+                </div>
+                <div class="carousel-item">
+                  <div class="ratio ratio-16x9"><img src="img/coches/polo-lateral.jpg" class="object-fit-cover" alt="Vista lateral"></div>
+                </div>
+                <div class="carousel-item">
+                  <div class="ratio ratio-16x9"><img src="img/coches/polo-salpicadero.jpg" class="object-fit-cover" alt="Salpicadero y volante"></div>
+                </div>
+                <div class="carousel-item">
+                  <div class="ratio ratio-16x9"><img src="img/coches/polo-maletero.jpg" class="object-fit-cover" alt="Maletero"></div>
+                </div>
+                <div class="carousel-item">
+                  <div class="ratio ratio-16x9"><img src="img/coches/polo-asientos.jpg" class="object-fit-cover" alt="Asientos delanteros"></div>
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselDetalle" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+                <span class="visually-hidden">Foto anterior</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselDetalle" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+                <span class="visually-hidden">Foto siguiente</span>
+              </button>
+            </div>
+
+
+            <!-- Miniaturas: los indicadores del carousel -->
+
+            <div class="carousel-indicators position-static m-0 gap-2">
+              <button type="button" class="miniatura active" data-bs-target="#carouselDetalle" data-bs-slide-to="0" aria-current="true" aria-label="Ver foto 1: Vista frontal del Volkswagen Polo"><span class="ratio ratio-16x9 d-block"><img src="img/coches/polo-principal.jpg" class="object-fit-cover" alt=""></span></button>
+              <button type="button" class="miniatura" data-bs-target="#carouselDetalle" data-bs-slide-to="1" aria-label="Ver foto 2: Vista lateral"><span class="ratio ratio-16x9 d-block"><img src="img/coches/polo-lateral.jpg" class="object-fit-cover" alt=""></span></button>
+              <button type="button" class="miniatura" data-bs-target="#carouselDetalle" data-bs-slide-to="2" aria-label="Ver foto 3: Salpicadero y volante"><span class="ratio ratio-16x9 d-block"><img src="img/coches/polo-salpicadero.jpg" class="object-fit-cover" alt=""></span></button>
+              <button type="button" class="miniatura" data-bs-target="#carouselDetalle" data-bs-slide-to="3" aria-label="Ver foto 4: Maletero"><span class="ratio ratio-16x9 d-block"><img src="img/coches/polo-maletero.jpg" class="object-fit-cover" alt=""></span></button>
+              <button type="button" class="miniatura" data-bs-target="#carouselDetalle" data-bs-slide-to="4" aria-label="Ver foto 5: Asientos delanteros"><span class="ratio ratio-16x9 d-block"><img src="img/coches/polo-asientos.jpg" class="object-fit-cover" alt=""></span></button>
+            </div>
+          </div>
+
+          <p class="antetitulo mb-1">Renting de vehículos</p>
+          <h1 class="mb-1">Volkswagen Polo</h1>
+          <p class="text-body-secondary mb-2">R-Line 1.0 TSI 95 CV · Manual 5 velocidades</p>
+          <p class="d-flex align-items-center gap-2 small mb-4">
+            <span class="text-warning text-nowrap" aria-hidden="true"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></span>
+            <span><strong>4,8</strong> de 5 · 47 opiniones · <a href="catalogo.html">Elegir otro coche</a></span>
+          </p>
+
+          <!-- Ficha técnica -->
+
+          <h2 class="h3 mb-3">Ficha técnica</h2>
+          <dl class="row row-cols-2 row-cols-md-3 g-0 border-top border-start mx-0 mb-4 small">
+            <div class="col border-end border-bottom p-3"><dt class="fw-normal text-body-secondary">Largo</dt><dd class="fw-semibold mb-0">4.074 mm</dd></div>
+            <div class="col border-end border-bottom p-3"><dt class="fw-normal text-body-secondary">Alto</dt><dd class="fw-semibold mb-0">1.451 mm</dd></div>
+            <div class="col border-end border-bottom p-3"><dt class="fw-normal text-body-secondary">Ancho</dt><dd class="fw-semibold mb-0">1.751 mm</dd></div>
+            <div class="col border-end border-bottom p-3"><dt class="fw-normal text-body-secondary">Combustible</dt><dd class="fw-semibold mb-0">Gasolina</dd></div>
+            <div class="col border-end border-bottom p-3"><dt class="fw-normal text-body-secondary">Velocidad máx.</dt><dd class="fw-semibold mb-0">188 km/h</dd></div>
+            <div class="col border-end border-bottom p-3"><dt class="fw-normal text-body-secondary">Plazas</dt><dd class="fw-semibold mb-0">5 plazas</dd></div>
+          </dl>
+
+          <h2 class="h3 mb-3">Características</h2>
+          <div class="row row-cols-2 row-cols-md-4 g-2 mb-4">
+            <div class="col"><div class="bg-body-tertiary rounded-3 p-3 h-100"><i class="bi bi-gear text-primary" aria-hidden="true"></i><p class="small text-body-secondary mb-0 mt-1">Motor</p><p class="small fw-semibold mb-0">1.0 TSI 95 CV</p></div></div>
+            <div class="col"><div class="bg-body-tertiary rounded-3 p-3 h-100"><i class="bi bi-diagram-3 text-primary" aria-hidden="true"></i><p class="small text-body-secondary mb-0 mt-1">Cambio</p><p class="small fw-semibold mb-0">Manual 5 vel.</p></div></div>
+            <div class="col"><div class="bg-body-tertiary rounded-3 p-3 h-100"><i class="bi bi-fuel-pump text-primary" aria-hidden="true"></i><p class="small text-body-secondary mb-0 mt-1">Consumo mixto</p><p class="small fw-semibold mb-0">5,4 l/100 km</p></div></div>
+            <div class="col"><div class="bg-body-tertiary rounded-3 p-3 h-100"><i class="bi bi-leaf text-primary" aria-hidden="true"></i><p class="small text-body-secondary mb-0 mt-1">Etiqueta DGT</p><p class="small fw-semibold mb-0">C</p></div></div>
+          </div>
+
+          <div class="row row-cols-1 row-cols-sm-2 g-4 small mb-2">
+            <div class="col">
+              <h3 class="h6">Seguridad</h3>
+              <ul class="text-body-secondary mb-3"><li>Frenada de emergencia</li><li>Asistente de carril</li><li>Sensores de aparcamiento</li></ul>
+              <h3 class="h6">Confort</h3>
+              <ul class="text-body-secondary mb-0"><li>Climatizador automático</li><li>Control de crucero</li><li>Maletero de 351 l</li></ul>
+            </div>
+            <div class="col">
+              <h3 class="h6">Conectividad</h3>
+              <ul class="text-body-secondary mb-3"><li>Pantalla táctil de 8"</li><li>Apple CarPlay y Android Auto</li><li>Cuadro digital</li></ul>
+              <h3 class="h6">Exterior</h3>
+              <ul class="text-body-secondary mb-0"><li>Faros LED</li><li>Llantas de aleación de 16"</li><li>Color Beige Ascot</li></ul>
+            </div>
+          </div>
+
+          <h2 class="h3 border-top pt-4 mt-4 mb-3">¿Qué incluye el renting?</h2>
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-3">
+            <div class="col">
+              <div class="card h-100"><div class="card-body p-3">
+                <h3 class="h6"><i class="bi bi-shield-check text-primary me-2" aria-hidden="true"></i>Seguro a todo riesgo</h3>
+                <p class="small text-body-secondary mb-0">Con franquicia de 300 €. Puedes quitarla en extras.</p>
+              </div></div>
+            </div>
+            <div class="col">
+              <div class="card h-100"><div class="card-body p-3">
+                <h3 class="h6"><i class="bi bi-wrench text-primary me-2" aria-hidden="true"></i>Mantenimiento</h3>
+                <p class="small text-body-secondary mb-0">Revisiones oficiales, averías y piezas de desgaste.</p>
+              </div></div>
+            </div>
+            <div class="col">
+              <div class="card h-100"><div class="card-body p-3">
+                <h3 class="h6"><i class="bi bi-receipt text-primary me-2" aria-hidden="true"></i>Impuestos</h3>
+                <p class="small text-body-secondary mb-0">Matriculación e impuesto de circulación.</p>
+              </div></div>
+            </div>
+            <div class="col">
+              <div class="card h-100"><div class="card-body p-3">
+                <h3 class="h6"><i class="bi bi-truck text-primary me-2" aria-hidden="true"></i>Asistencia 24 h</h3>
+                <p class="small text-body-secondary mb-0">Grúa y ayuda en carretera en toda España.</p>
+              </div></div>
+            </div>
+            <div class="col">
+              <div class="card h-100"><div class="card-body p-3">
+                <h3 class="h6"><i class="bi bi-life-preserver text-primary me-2" aria-hidden="true"></i>Neumáticos</h3>
+                <p class="small text-body-secondary mb-0">Cambio por desgaste según el kilometraje contratado.</p>
+              </div></div>
+            </div>
+            <div class="col">
+              <div class="card h-100"><div class="card-body p-3">
+                <h3 class="h6"><i class="bi bi-car-front text-primary me-2" aria-hidden="true"></i>Vehículo de sustitución</h3>
+                <p class="small text-body-secondary mb-0">Mientras tu coche esté en el taller más de 24 h.</p>
+              </div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- COLUMNA DERECHA: RESERVA -->
+
+        <aside class="col-12 col-lg-5 col-xl-4" aria-labelledby="tituloReserva">
+          <div class="card border shadow-sm panel-reserva">
+            <div class="card-body p-4">
+              <div class="d-flex justify-content-between align-items-center mb-1">
+                <h2 id="tituloReserva" class="h6 text-body-secondary fw-normal mb-0">Cuota mensual</h2>
+                <span class="badge estado-disponible"><i class="bi bi-check-circle me-1" aria-hidden="true"></i>Disponible</span>
+              </div>
+              <p class="mb-1"><span class="h2 fw-semibold">480 €</span> <span class="text-body-secondary">/ mes · IVA incl.</span></p>
+              <p class="small text-body-secondary mb-4">12 meses · 5.760 € en total</p>
+
+              <form action="formulario.html">
+                <fieldset class="mb-4">
+                  <legend class="form-label fs-6 mb-2">Duración del contrato</legend>
+                  <div class="d-flex flex-wrap gap-2">
+                    <input type="radio" class="btn-check" name="duracion" id="duracion12m" value="12" autocomplete="off" checked>
+                    <label class="btn btn-outline-secondary btn-opcion flex-fill" for="duracion12m">12 m</label>
+                    <input type="radio" class="btn-check" name="duracion" id="duracion24m" value="24" autocomplete="off">
+                    <label class="btn btn-outline-secondary btn-opcion flex-fill" for="duracion24m">24 m</label>
+                    <input type="radio" class="btn-check" name="duracion" id="duracion36m" value="36" autocomplete="off">
+                    <label class="btn btn-outline-secondary btn-opcion flex-fill" for="duracion36m">36 m</label>
+                    <input type="radio" class="btn-check" name="duracion" id="duracion48m" value="48" autocomplete="off">
+                    <label class="btn btn-outline-secondary btn-opcion flex-fill" for="duracion48m">48 m</label>
+                  </div>
+                </fieldset>
+
+                <fieldset class="mb-4">
+                  <legend class="form-label fs-6 mb-2">Kilómetros al año</legend>
+                  <div class="d-flex flex-wrap gap-2">
+                    <input type="radio" class="btn-check" name="km" id="km10k" value="10000" autocomplete="off">
+                    <label class="btn btn-outline-secondary btn-opcion flex-fill" for="km10k">10k</label>
+                    <input type="radio" class="btn-check" name="km" id="km15k" value="15000" autocomplete="off" checked>
+                    <label class="btn btn-outline-secondary btn-opcion flex-fill" for="km15k">15k</label>
+                    <input type="radio" class="btn-check" name="km" id="km20k" value="20000" autocomplete="off">
+                    <label class="btn btn-outline-secondary btn-opcion flex-fill" for="km20k">20k</label>
+                    <input type="radio" class="btn-check" name="km" id="km25k" value="25000" autocomplete="off">
+                    <label class="btn btn-outline-secondary btn-opcion flex-fill" for="km25k">25k</label>
+                    <input type="radio" class="btn-check" name="km" id="km30k" value="30000" autocomplete="off">
+                    <label class="btn btn-outline-secondary btn-opcion flex-fill" for="km30k">30k</label>
+                  </div>
+                </fieldset>
+
+                <!-- ESPACIO PARA EL CALENDARIO -->
+
+                <fieldset class="mb-4">
+                  <legend class="form-label fs-6 mb-2">Fecha de recogida</legend>
+                  <div id="calendario" data-vehiculo="polo" class="calendario border rounded-3 bg-body-tertiary d-flex flex-column align-items-center justify-content-center text-center p-3">
+                    <i class="bi bi-calendar3 fs-1 text-primary mb-2" aria-hidden="true"></i>
+                    <p class="fw-semibold mb-1">Calendario de disponibilidad</p>
+                    <p class="small text-body-secondary mb-0">Aquí se mostrará el calendario para elegir el día de recogida.</p>
+                  </div>
+                </fieldset>
+
+                <div class="mb-4">
+                  <label for="puntoRecogida" class="form-label">Punto de recogida</label>
+                  <select class="form-select" id="puntoRecogida">
+                    <option selected>Elche – Parque Empresarial</option>
+                    <option>Alicante – Centro</option>
+                    <option>Valencia – Aeropuerto</option>
+                  </select>
+                </div>
+
+                <fieldset class="mb-4">
+                  <legend class="form-label fs-6 mb-2">Extras opcionales</legend>
+                  <div class="form-check d-flex justify-content-between small mb-2">
+                    <span><input class="form-check-input me-2" type="checkbox" id="extraFranquicia"><label class="form-check-label" for="extraFranquicia">Seguro sin franquicia</label></span><span class="text-body-secondary">+25 €</span>
+                  </div>
+                  <div class="form-check d-flex justify-content-between small mb-2">
+                    <span><input class="form-check-input me-2" type="checkbox" id="extraConductor"><label class="form-check-label" for="extraConductor">Conductor adicional</label></span><span class="text-body-secondary">+15 €</span>
+                  </div>
+                  <div class="form-check d-flex justify-content-between small">
+                    <span><input class="form-check-input me-2" type="checkbox" id="extraInvierno"><label class="form-check-label" for="extraInvierno">Neumáticos de invierno</label></span><span class="text-body-secondary">+12 €</span>
+                  </div>
+                </fieldset>
+
+                <ul class="list-unstyled small d-grid gap-1 border-top pt-3 mb-4">
+                  <li><i class="bi bi-check2 text-primary me-2" aria-hidden="true"></i>Seguro a todo riesgo</li>
+                  <li><i class="bi bi-check2 text-primary me-2" aria-hidden="true"></i>Mantenimiento e impuestos</li>
+                  <li><i class="bi bi-check2 text-primary me-2" aria-hidden="true"></i>Asistencia en carretera 24 h</li>
+                </ul>
+
+                <div class="d-grid">
+                  <button type="submit" class="btn btn-primary btn-lg">Reservar</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer id="contacto" class="bg-body-tertiary border-top pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-12 col-md-6 col-lg-5">
+          <img class="mb-3" src="img/logo.svg" alt="Vinalocar" width="184" height="50">
+          <p class="text-body-secondary">Renting de vehículos de 12 a 48 meses, con cuotas claras y disponibilidad real.</p>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-3">
+          <h2 class="h3">Enlaces</h2>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html">Inicio</a></li>
+            <li class="mb-2"><a href="catalogo.html">Catálogo</a></li>
+            <li class="mb-2"><a href="como-funciona.html">Cómo funciona</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-md-12 col-lg-4">
+          <h2 class="h3">Contacto</h2>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Elche Parque Empresarial (Alicante)</li>
+            <li class="mb-2"><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:info@vinalocar.example">info@vinalocar.example</a></li>
+          </ul>
+          <div class="d-flex gap-3 fs-4">
+            <a href="https://www.instagram.com/" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+      </div>
+      <p class="border-top text-body-secondary small mt-4 mb-0 pt-3">© 2026 Vinalocar. Proyecto académico con datos ficticios.</p>
+    </div>
+    
+  </footer>
+
+  <!-- VENTANA DE INICIO DE SESIÓN -->
+
+  <div class="modal fade" id="modalSesion" tabindex="-1" aria-labelledby="tituloSesion" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h3" id="tituloSesion">Iniciar sesión</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <form class="modal-body">
+          <div class="mb-3">
+            <label class="form-label" for="correoSesion">Correo electrónico</label>
+            <input class="form-control" type="email" id="correoSesion" autocomplete="email">
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="claveSesion">Contraseña</label>
+            <input class="form-control" type="password" id="claveSesion" autocomplete="current-password">
+          </div>
+          <button class="btn btn-primary w-100" type="button" data-bs-dismiss="modal">Entrar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript propio de Bootstrap. Necesario para el carousel y el menú móvil -->
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

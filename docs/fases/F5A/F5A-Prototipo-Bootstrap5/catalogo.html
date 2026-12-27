@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo | Vinalocar</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <a class="visually-hidden-focusable p-2" href="#contenido">Saltar al contenido</a>
+
+  <!-- MENÚ SUPERIOR -->
+
+  <header class="sticky-top bg-white shadow-sm">
+
+    <nav class="navbar navbar-expand-lg" aria-label="Menú principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="img/logo.svg" alt="Vinalocar, ir a inicio" width="184" height="50">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto me-lg-4 gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link active" href="catalogo.html">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="como-funciona.html">Cómo funciona</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+          <button class="btn btn-outline-primary my-2 my-lg-0" type="button"
+                  data-bs-toggle="modal" data-bs-target="#modalSesion">Iniciar sesión</button>
+        </div>
+        
+      </div>
+
+    </nav>
+
+  </header>
+
+  <!-- CONTENIDO DE LA PÁGINA -->
+
+  <main id="contenido" class="flex-grow-1">
+    <div class="bg-body-tertiary border-bottom">
+      <nav class="container py-2" aria-label="Ruta de navegación">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Catálogo</li>
+        </ol>
+      </nav>
+    </div>
+
+    <div class="container py-4 py-lg-5">
+      <h1 class="mb-4">Catálogo de vehículos</h1>
+
+      <!-- FILTROS -->
+
+      <form class="card shadow-sm rounded-4 mb-5" action="catalogo.html" aria-label="Filtros del catálogo">
+        <div class="card-body p-4">
+          <ul class="nav nav-pills gap-lg-3 border-bottom pb-3 mb-3" role="tablist">
+            <li class="nav-item" role="presentation"><button class="nav-link active" id="basica-tab" type="button" role="tab" data-bs-toggle="pill" data-bs-target="#basica" aria-controls="basica" aria-selected="true">Buscar coches</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" id="tipo-tab" type="button" role="tab" data-bs-toggle="pill" data-bs-target="#tipo" aria-controls="tipo" aria-selected="false">Tipo de coche</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" id="precio-tab" type="button" role="tab" data-bs-toggle="pill" data-bs-target="#precio" aria-controls="precio" aria-selected="false">Rango de precio</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" id="avanzada-tab" type="button" role="tab" data-bs-toggle="pill" data-bs-target="#avanzada" aria-controls="avanzada" aria-selected="false">Búsqueda avanzada</button></li>
+          </ul>
+
+
+          <div class="row g-3 align-items-end">
+
+          <div class="col-12 col-lg tab-content">
+            <div class="tab-pane fade show active" id="basica" role="tabpanel" aria-labelledby="basica-tab" tabindex="0">
+              <div class="row row-cols-2 row-cols-md-3 row-cols-xl-6 g-3">
+                <div class="col">
+                  <label class="form-label small text-body-secondary" for="combustible">Combustible</label>
+                  <select class="form-select form-select-sm" id="combustible">
+                    <option selected>Cualquiera</option>
+                    <option>Gasolina</option>
+                    <option>Diésel</option>
+                    <option>Híbrido</option>
+                  </select>
+                </div>
+
+
+                <div class="col">
+                  <label class="form-label small text-body-secondary" for="modelo">Modelo</label>
+                  <select class="form-select form-select-sm" id="modelo">
+                    <option selected>Todos</option>
+                    <option>Acura RLX</option>
+                    <option>Audi RS7</option>
+                    <option>Citroën Berlingo</option>
+                    <option>Ford Fiesta</option>
+                    <option>Ford Transit</option>
+                    <option>Mercedes Clase M</option>
+                    <option>Mercedes Clase S</option>
+                    <option>Volkswagen Polo</option>
+                    <option>Volkswagen T-Roc</option>
+                  </select>
+                </div>
+
+
+                <div class="col">
+                  <label class="form-label small text-body-secondary" for="precioMin">Precio mínimo</label>
+                  <select class="form-select form-select-sm" id="precioMin">
+                    <option selected>Cualquiera</option>
+                    <option>200 €</option>
+                    <option>300 €</option>
+                    <option>400 €</option>
+                    <option>500 €</option>
+                  </select>
+                </div>
+
+
+                <div class="col">
+                  <label class="form-label small text-body-secondary" for="precioMax">Precio máximo</label>
+                  <select class="form-select form-select-sm" id="precioMax">
+                    <option selected>Cualquiera</option>
+                    <option>200 €</option>
+                    <option>300 €</option>
+                    <option>400 €</option>
+                    <option>500 €</option>
+                  </select>
+                </div>
+
+
+                <div class="col">
+                  <label class="form-label small text-body-secondary" for="anio">Año</label>
+                  <select class="form-select form-select-sm" id="anio">
+                    <option selected>Cualquiera</option>
+                    <option>2026</option>
+                    <option>2025</option>
+                    <option>2024</option>
+                  </select>
+                </div>
+
+
+                <div class="col">
+                  <label class="form-label small text-body-secondary" for="ubicacion">Ubicación</label>
+                  <select class="form-select form-select-sm" id="ubicacion">
+                    <option selected>Cualquiera</option>
+                    <option>Elche</option>
+                    <option>Alicante</option>
+                    <option>Valencia</option>
+                  </select>
+                </div>
+
+
+              </div>
+
+            </div>
+
+
+            <div class="tab-pane fade" id="tipo" role="tabpanel" aria-labelledby="tipo-tab" tabindex="0">
+              <div class="row row-cols-2 row-cols-md-3 row-cols-xl-6 g-3">
+                <div class="col"><div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="t0"><label class="form-check-label" for="t0">Compacto</label>
+                </div></div>
+
+                <div class="col"><div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="t1"><label class="form-check-label" for="t1">Berlina</label>
+                </div></div>
+
+                <div class="col"><div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="t2"><label class="form-check-label" for="t2">SUV</label>
+                </div></div>
+
+                <div class="col"><div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="t3"><label class="form-check-label" for="t3">Coupé</label>
+                </div></div>
+
+                <div class="col"><div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="t4"><label class="form-check-label" for="t4">Monovolumen</label>
+                </div></div>
+
+                <div class="col"><div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="t5"><label class="form-check-label" for="t5">Furgoneta</label>
+                </div></div>
+
+              </div>
+            </div>
+
+
+            <div class="tab-pane fade" id="precio" role="tabpanel" aria-labelledby="precio-tab" tabindex="0">
+              <div class="row row-cols-2 row-cols-xl-6 g-3">
+                <div class="col">
+                  <label class="form-label small text-body-secondary" for="cuotaDesde">Cuota desde</label>
+                  <select class="form-select form-select-sm" id="cuotaDesde">
+                    <option selected>Cualquiera</option>
+                    <option>200 €</option>
+                    <option>300 €</option>
+                    <option>400 €</option>
+                    <option>500 €</option>
+                  </select>
+                </div>
+
+                <div class="col">
+                  <label class="form-label small text-body-secondary" for="cuotaHasta">Cuota hasta</label>
+                  <select class="form-select form-select-sm" id="cuotaHasta">
+                    <option selected>Cualquiera</option>
+                    <option>200 €</option>
+                    <option>300 €</option>
+                    <option>400 €</option>
+                    <option>500 €</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="tab-pane fade" id="avanzada" role="tabpanel" aria-labelledby="avanzada-tab" tabindex="0">
+              <div class="row row-cols-2 row-cols-md-3 row-cols-xl-6 g-3">
+                <div class="col">
+                  <label class="form-label small text-body-secondary" for="cambio">Cambio</label>
+                  <select class="form-select form-select-sm" id="cambio">
+                    <option selected>Cualquiera</option>
+                    <option>Manual</option>
+                    <option>Automático</option>
+                  </select>
+                </div>
+
+
+                <div class="col">
+                  <label class="form-label small text-body-secondary" for="plazas">Plazas</label>
+                  <select class="form-select form-select-sm" id="plazas">
+                    <option selected>Cualquiera</option>
+                    <option>5 plazas</option>
+                    <option>7 o más</option>
+                  </select>
+                </div>
+
+
+                <div class="col">
+                  <label class="form-label small text-body-secondary" for="plazo">Duración del contrato</label>
+                  <select class="form-select form-select-sm" id="plazo">
+                    <option selected>Cualquiera</option>
+                    <option>12 meses</option>
+                    <option>24 meses</option>
+                    <option>36 meses</option>
+                    <option>48 meses</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-12 col-lg-auto"><button class="btn btn-primary w-100 px-4" type="submit">Buscar coches</button></div>
+          </div>
+
+        </div>
+      </form>
+
+      <p class="text-body-secondary">Mostrando 1–6 de 9 vehículos</p>
+
+      <!-- TARJETAS -->
+
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 g-xl-5">
+        <div class="col">
+          <article class="card h-100 overflow-hidden">
+            <img class="card-img-top h-auto" src="img/coches/mercedes-clase-s.jpg" alt="Mercedes Clase S plateado" width="840" height="560">
+            <div class="card-body d-flex justify-content-between align-items-baseline gap-2">
+              <h2 class="h3 mb-0"><a class="stretched-link link-body-emphasis text-decoration-none" href="reserva.html">Mercedes Clase S</a></h2>
+              <p class="mb-0 text-nowrap"><span class="fs-5 fw-semibold text-primary">410 €</span><small class="text-body-secondary">/mes</small></p>
+            </div>
+            <ul class="card-footer list-unstyled row row-cols-3 g-0 text-center small text-body-secondary mb-0 px-0">
+              <li class="col">Gasolina</li>
+              <li class="col border-start border-end">Berlina</li>
+              <li class="col">Automático</li>
+            </ul>
+          </article>
+        </div>
+
+
+        <div class="col">
+          <article class="card h-100 overflow-hidden">
+            <img class="card-img-top h-auto" src="img/coches/mercedes-clase-m.jpg" alt="Mercedes Clase M gris oscuro" width="840" height="560">
+            <div class="card-body d-flex justify-content-between align-items-baseline gap-2">
+              <h2 class="h3 mb-0"><a class="stretched-link link-body-emphasis text-decoration-none" href="reserva.html">Mercedes Clase M</a></h2>
+              <p class="mb-0 text-nowrap"><span class="fs-5 fw-semibold text-primary">305 €</span><small class="text-body-secondary">/mes</small></p>
+            </div>
+
+            <ul class="card-footer list-unstyled row row-cols-3 g-0 text-center small text-body-secondary mb-0 px-0">
+              <li class="col">Híbrido</li>
+              <li class="col border-start border-end">SUV</li>
+              <li class="col">Automático</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card h-100 overflow-hidden">
+            <img class="card-img-top h-auto" src="img/coches/audi-rs7.jpg" alt="Audi RS7 rojo" width="840" height="560">
+            <div class="card-body d-flex justify-content-between align-items-baseline gap-2">
+              <h2 class="h3 mb-0"><a class="stretched-link link-body-emphasis text-decoration-none" href="reserva.html">Audi RS7</a></h2>
+              <p class="mb-0 text-nowrap"><span class="fs-5 fw-semibold text-primary">475 €</span><small class="text-body-secondary">/mes</small></p>
+            </div>
+            <ul class="card-footer list-unstyled row row-cols-3 g-0 text-center small text-body-secondary mb-0 px-0">
+              <li class="col">Gasolina</li>
+              <li class="col border-start border-end">Coupé</li>
+              <li class="col">Automático</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card h-100 overflow-hidden">
+            <img class="card-img-top h-auto" src="img/coches/vw-troc.jpg" alt="Volkswagen T-Roc amarillo" width="840" height="560">
+            <div class="card-body d-flex justify-content-between align-items-baseline gap-2">
+              <h2 class="h3 mb-0"><a class="stretched-link link-body-emphasis text-decoration-none" href="reserva.html">Volkswagen T-Roc</a></h2>
+              <p class="mb-0 text-nowrap"><span class="fs-5 fw-semibold text-primary">340 €</span><small class="text-body-secondary">/mes</small></p>
+            </div>
+            <ul class="card-footer list-unstyled row row-cols-3 g-0 text-center small text-body-secondary mb-0 px-0">
+              <li class="col">Gasolina</li>
+              <li class="col border-start border-end">SUV</li>
+              <li class="col">Automático</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card h-100 overflow-hidden">
+            <img class="card-img-top h-auto" src="img/coches/vw-polo.jpg" alt="Volkswagen Polo gris claro" width="840" height="560">
+            <div class="card-body d-flex justify-content-between align-items-baseline gap-2">
+              <h2 class="h3 mb-0"><a class="stretched-link link-body-emphasis text-decoration-none" href="reserva.html">Volkswagen Polo</a></h2>
+              <p class="mb-0 text-nowrap"><span class="fs-5 fw-semibold text-primary">480 €</span><small class="text-body-secondary">/mes</small></p>
+            </div>
+            <ul class="card-footer list-unstyled row row-cols-3 g-0 text-center small text-body-secondary mb-0 px-0">
+              <li class="col">Gasolina</li>
+              <li class="col border-start border-end">Compacto</li>
+              <li class="col">Manual</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card h-100 overflow-hidden">
+            <img class="card-img-top h-auto" src="img/coches/ford-fiesta.jpg" alt="Ford Fiesta azul" width="840" height="560">
+            <div class="card-body d-flex justify-content-between align-items-baseline gap-2">
+              <h2 class="h3 mb-0"><a class="stretched-link link-body-emphasis text-decoration-none" href="reserva.html">Ford Fiesta</a></h2>
+              <p class="mb-0 text-nowrap"><span class="fs-5 fw-semibold text-primary">240 €</span><small class="text-body-secondary">/mes</small></p>
+            </div>
+            <ul class="card-footer list-unstyled row row-cols-3 g-0 text-center small text-body-secondary mb-0 px-0">
+              <li class="col">Gasolina</li>
+              <li class="col border-start border-end">Compacto</li>
+              <li class="col">Manual</li>
+            </ul>
+          </article>
+        </div>
+
+      </div>
+
+      <!-- PAGINACIÓN -->
+
+      <nav class="mt-5" aria-label="Páginas del catálogo">
+        <ul class="pagination justify-content-center mb-0">
+          <li class="page-item disabled"><span class="page-link">Anterior</span></li>
+          <li class="page-item active"><a class="page-link" href="catalogo.html" aria-current="page" aria-label="Página 1">1</a></li>
+          <li class="page-item"><a class="page-link" href="catalogo-2.html" aria-label="Página 2">2</a></li>
+          <li class="page-item"><a class="page-link" href="catalogo-2.html">Siguiente</a></li>
+        </ul>
+      </nav>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer id="contacto" class="bg-body-tertiary border-top pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-12 col-md-6 col-lg-5">
+          <img class="mb-3" src="img/logo.svg" alt="Vinalocar" width="184" height="50">
+          <p class="text-body-secondary">Renting de vehículos de 12 a 48 meses, con cuotas claras y disponibilidad real.</p>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-3">
+          <h2 class="h3">Enlaces</h2>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html">Inicio</a></li>
+            <li class="mb-2"><a href="catalogo.html">Catálogo</a></li>
+            <li class="mb-2"><a href="como-funciona.html">Cómo funciona</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-md-12 col-lg-4">
+          <h2 class="h3">Contacto</h2>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Elche Parque Empresarial (Alicante)</li>
+            <li class="mb-2"><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:info@vinalocar.example">info@vinalocar.example</a></li>
+          </ul>
+          <div class="d-flex gap-3 fs-4">
+            <a href="https://www.instagram.com/" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+      </div>
+      <p class="border-top text-body-secondary small mt-4 mb-0 pt-3">© 2026 Vinalocar. Proyecto académico con datos ficticios.</p>
+    </div>
+    
+  </footer>
+
+  <!-- VENTANA DE INICIO DE SESIÓN -->
+
+  <div class="modal fade" id="modalSesion" tabindex="-1" aria-labelledby="tituloSesion" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h3" id="tituloSesion">Iniciar sesión</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+
+        <form class="modal-body">
+          <div class="mb-3">
+            <label class="form-label" for="correoSesion">Correo electrónico</label>
+            <input class="form-control" type="email" id="correoSesion" autocomplete="email">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label" for="claveSesion">Contraseña</label>
+            <input class="form-control" type="password" id="claveSesion" autocomplete="current-password">
+          </div>
+
+          <button class="btn btn-primary w-100" type="button" data-bs-dismiss="modal">Entrar</button>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript propio de Bootstrap. Necesario para el carousel y el menú móvil -->
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

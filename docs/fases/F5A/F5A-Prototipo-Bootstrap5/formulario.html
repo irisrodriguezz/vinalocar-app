@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulario de reserva | Vinalocar</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <a class="visually-hidden-focusable p-2" href="#contenido">Saltar al contenido</a>
+
+  <!-- MENÚ SUPERIOR -->
+
+  <header class="sticky-top bg-white shadow-sm">
+
+    <nav class="navbar navbar-expand-lg" aria-label="Menú principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="img/logo.svg" alt="Vinalocar, ir a inicio" width="184" height="50">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto me-lg-4 gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link active" href="catalogo.html">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="como-funciona.html">Cómo funciona</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+          <button class="btn btn-outline-primary my-2 my-lg-0" type="button"
+                  data-bs-toggle="modal" data-bs-target="#modalSesion">Iniciar sesión</button>
+        </div>
+        
+      </div>
+
+    </nav>
+
+  </header>
+
+  <!-- CONTENIDO DE LA PÁGINA -->
+
+  <main id="contenido" class="flex-grow-1">
+
+
+    <div class="bg-body-tertiary border-bottom">
+      <nav class="container py-2" aria-label="Ruta de navegación">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+          <li class="breadcrumb-item"><a href="catalogo.html">Catálogo</a></li>
+          <li class="breadcrumb-item"><a href="reserva.html">Volkswagen Polo</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Tus datos</li>
+        </ol>
+      </nav>
+    </div>
+
+    <div class="container py-4 py-lg-5">
+
+      <h1 class="mb-4">Formulario de reserva</h1>
+
+      <form>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <section class="card h-100" aria-labelledby="paso1">
+              <div class="card-body p-4">
+                <h2 class="h3 mb-4" id="paso1">Tus datos</h2>
+                <div class="row g-3">
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="nombre">Nombre</label>
+                    <input class="form-control" type="text" id="nombre" name="nombre" autocomplete="given-name" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="apellidos">Apellidos</label>
+                    <input class="form-control" type="text" id="apellidos" name="apellidos" autocomplete="family-name" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="correo">Correo electrónico</label>
+                    <input class="form-control" type="email" id="correo" name="correo" autocomplete="email" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="telefono">Teléfono</label>
+                    <input class="form-control" type="tel" id="telefono" name="telefono" autocomplete="tel" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="nacimiento">Fecha de nacimiento</label>
+                    <input class="form-control" type="date" id="nacimiento" name="nacimiento" autocomplete="bday" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="documento">DNI / NIE</label>
+                    <input class="form-control" type="text" id="documento" name="documento" required>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label" for="carnet">Fecha de expedición del carnet de conducir</label>
+                    <input class="form-control" type="date" id="carnet" name="carnet" required>
+                  </div>
+
+                </div>
+              </div>
+            </section>
+          </div>
+
+
+
+          <div class="col-lg-5">
+            <section class="card h-100" aria-labelledby="resumen">
+              <img class="card-img-top h-auto" src="img/coches/polo-principal.jpg" alt="Volkswagen Polo gris claro visto de frente" width="1280" height="720">
+              
+              <div class="card-body p-4">
+                <span class="badge estado-disponible mb-2">Disponible</span>
+                <h2 class="h3" id="resumen">Volkswagen Polo</h2>
+                <p class="mb-3"><span class="h2">480 €</span> <span class="text-body-secondary">/ mes · IVA incl.</span></p>
+                <dl class="row mb-0">
+                  <dt class="col-6 fw-normal text-body-secondary">Recogida</dt>
+                  <dd class="col-6 text-end" id="resumenRecogida">23/03/2027</dd>
+                  <dt class="col-6 fw-normal text-body-secondary">Fin de contrato</dt>
+                  <dd class="col-6 text-end" id="resumenFin">23/03/2028</dd>
+                  <dt class="col-6 fw-normal text-body-secondary">Lugar</dt>
+                  <dd class="col-6 text-end">Elche Parque Empresarial</dd>
+                  <dt class="col-6 border-top pt-3">Total 12 meses</dt>
+                  <dd class="col-6 border-top pt-3 text-end fw-bold">5.760 €</dd>
+                </dl>
+                <button class="btn btn-primary w-100 mt-3" type="button">Solicitar reserva</button>
+              </div>
+
+            </section>
+          </div>
+
+
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer id="contacto" class="bg-body-tertiary border-top pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-12 col-md-6 col-lg-5">
+          <img class="mb-3" src="img/logo.svg" alt="Vinalocar" width="184" height="50">
+          <p class="text-body-secondary">Renting de vehículos de 12 a 48 meses, con cuotas claras y disponibilidad real.</p>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-3">
+          <h2 class="h3">Enlaces</h2>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html">Inicio</a></li>
+            <li class="mb-2"><a href="catalogo.html">Catálogo</a></li>
+            <li class="mb-2"><a href="como-funciona.html">Cómo funciona</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-md-12 col-lg-4">
+          <h2 class="h3">Contacto</h2>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Elche Parque Empresarial (Alicante)</li>
+            <li class="mb-2"><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:info@vinalocar.example">info@vinalocar.example</a></li>
+          </ul>
+          <div class="d-flex gap-3 fs-4">
+            <a href="https://www.instagram.com/" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+      </div>
+      <p class="border-top text-body-secondary small mt-4 mb-0 pt-3">© 2026 Vinalocar. Proyecto académico con datos ficticios.</p>
+    </div>
+    
+  </footer>
+
+  <!-- VENTANA DE INICIO DE SESIÓN -->
+
+  <div class="modal fade" id="modalSesion" tabindex="-1" aria-labelledby="tituloSesion" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h3" id="tituloSesion">Iniciar sesión</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <form class="modal-body">
+          <div class="mb-3">
+            <label class="form-label" for="correoSesion">Correo electrónico</label>
+            <input class="form-control" type="email" id="correoSesion" autocomplete="email">
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="claveSesion">Contraseña</label>
+            <input class="form-control" type="password" id="claveSesion" autocomplete="current-password">
+          </div>
+          <button class="btn btn-primary w-100" type="button" data-bs-dismiss="modal">Entrar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript propio de Bootstrap. Necesario para el carousel y el menú móvil -->
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

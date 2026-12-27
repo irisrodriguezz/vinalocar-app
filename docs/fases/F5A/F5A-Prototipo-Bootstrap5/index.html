@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | Vinalocar</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <a class="visually-hidden-focusable p-2" href="#contenido">Saltar al contenido</a>
+
+  <!-- MENÚ SUPERIOR -->
+
+  <header class="sticky-top bg-white shadow-sm">
+
+    <nav class="navbar navbar-expand-lg" aria-label="Menú principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="img/logo.svg" alt="Vinalocar, ir a inicio" width="184" height="50">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto me-lg-4 gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link active" href="catalogo.html">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="como-funciona.html">Cómo funciona</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+          <button class="btn btn-outline-primary my-2 my-lg-0" type="button"
+                  data-bs-toggle="modal" data-bs-target="#modalSesion">Iniciar sesión</button>
+        </div>
+        
+      </div>
+
+    </nav>
+
+  </header>
+
+  <!-- CONTENIDO -->
+
+  <main id="contenido" class="flex-grow-1">
+
+    <!-- 1) PORTADA: imagen de fondo y tarjeta del buscador -->
+
+    <section class="portada position-relative">
+      <img class="portada-img object-fit-cover" src="img/hero.jpg" alt="Tres coches de renting con una ciudad al fondo">
+      <div class="container position-relative py-4 py-lg-5">
+        <div class="row">
+          <div class="col-md-8 col-lg-5 col-xl-4 mx-auto mx-lg-0">
+            <form class="card border-0 shadow rounded-4 p-4" action="catalogo.html">
+              
+              <p class="text-center mb-1" style="color: #C2410C; font-weight: 600;">Renting de 12 a 48 meses</p>
+              <h1 class="h2 text-center mb-3">Reserva tu coche</h1>
+              
+              <div class="form-floating mb-2">
+                <select class="form-select" id="tipo">
+                  <option selected>Cualquiera</option>
+                  <option>Compacto</option>
+                  <option>Berlina</option>
+                  <option>SUV</option>
+                  <option>Coupé</option>
+                  <option>Monovolumen</option>
+                  <option>Furgoneta</option>
+                </select>
+
+                <label for="tipo">Tipo de vehículo</label>
+              </div>
+              
+              <div class="form-floating mb-2">
+                <select class="form-select" id="recogida">
+                  <option selected>Elche Parque Empresarial</option>
+
+                </select>
+                <label for="recogida">Lugar de recogida</label>
+              </div>
+              
+              <div class="form-floating mb-2">
+                <select class="form-select" id="devolucion">
+                  <option selected>Elche Parque Empresarial</option>
+
+                </select>
+                <label for="devolucion">Lugar de devolución</label>
+              </div>
+              
+              <div class="form-floating mb-2">
+                <input class="form-control" type="date" id="fechaAlquiler">
+                <label for="fechaAlquiler">Fecha de alquiler</label>
+              </div>
+              
+              <div class="form-floating mb-3">
+                <input class="form-control" type="date" id="fechaDevolucion">
+                <label for="fechaDevolucion">Fecha de devolución</label>
+              </div>
+             
+              <button class="btn btn-primary w-100 py-2" type="submit">Buscar vehículo</button>
+            
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- 2) FRANJA DE MARCAS -->
+
+    <section class="bg-body-tertiary py-5" aria-label="Marcas de coches">
+      <div class="container">
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 g-4 text-center align-items-center">
+          <div class="col"><img class="img-fluid" src="img/marca-audi.png" alt="Audi" width="148" height="52"></div>
+          <div class="col"><img class="img-fluid" src="img/marca-citroen.png" alt="Citroën" width="102" height="72"></div>
+          <div class="col"><img class="img-fluid" src="img/marca-ford.png" alt="Ford" width="140" height="52"></div>
+          <div class="col"><img class="img-fluid" src="img/marca-honda.png" alt="Honda" width="79" height="64"></div>
+          <div class="col"><img class="img-fluid" src="img/marca-mercedes.png" alt="Mercedes-Benz" width="72" height="72"></div>
+          <div class="col"><img class="img-fluid" src="img/marca-volkswagen.png" alt="Volkswagen" width="72" height="72"></div>
+        </div>
+        <p class="small text-body-secondary text-center mt-4 mb-0">Las marcas y los logotipos pertenecen a sus propietarios. Uso académico, sin relación comercial.</p>
+      </div>
+    </section>
+
+    <!-- BLOQUE CON INFORMACIÓN -->
+
+    <div class="container">
+
+      <!-- 3) QUÉ ES VINALOCAR -->
+
+      <section class="py-5 text-center">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <h2>¿Qué es Vinalocar?</h2>
+            <p class="fs-5 text-body-secondary mb-0">Una web para contratar coches de renting sin llamadas ni esperas. Ves qué vehículos están libres, cuánto pagarás al mes y reservas en pocos pasos.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4) A QUIÉN VA DIRIGIDO (Tarjetas) -->
+
+      <section class="border-top py-5">
+
+        <h2 class="text-center mb-4">¿Para quién es?</h2>
+
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+
+            <div class="card h-100">
+              <div class="card-body p-4">
+                <i class="bi bi-person fs-2 text-primary" aria-hidden="true"></i>
+                <h3 class="mt-2">Particulares</h3>
+                <p class="text-body-secondary mb-0">Quieres estrenar coche con una cuota fija, sin sorpresas ni papeleo.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col">
+            <div class="card h-100">
+              <div class="card-body p-4">
+                <i class="bi bi-building fs-2 text-primary" aria-hidden="true"></i>
+                <h3 class="mt-2">Empresas</h3>
+                <p class="text-body-secondary mb-0">Necesitas vehículos para tu equipo y saber cuáles están libres.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100">
+              <div class="card-body p-4">
+                <i class="bi bi-clipboard-check fs-2 text-primary" aria-hidden="true"></i>
+                <h3 class="mt-2">Gestores de flota</h3>
+                <p class="text-body-secondary mb-0">Quieres controlar solicitudes y estados sin hojas de cálculo.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        
+      </section>
+
+      <!-- 5) QUÉ PUEDES HACER -->
+
+      <section class="border-top py-5">
+
+        <h2 class="text-center mb-4">¿Qué puedes hacer?</h2>
+
+        <ol class="list-unstyled row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 text-center mb-0">
+         
+          <li class="col">
+            <i class="bi bi-search fs-2 text-primary" aria-hidden="true"></i>
+            <h3 class="mt-2">Busca</h3>
+            <p class="text-body-secondary mb-0">Filtra el catálogo por tipo, precio y combustible.</p>
+          </li>
+
+          <li class="col">
+            <i class="bi bi-calculator fs-2 text-primary" aria-hidden="true"></i>
+            <h3 class="mt-2">Calcula</h3>
+            <p class="text-body-secondary mb-0">Elige plazo y kilómetros y consulta tu cuota.</p>
+          </li>
+
+          <li class="col">
+            <i class="bi bi-calendar-check fs-2 text-primary" aria-hidden="true"></i>
+            <h3 class="mt-2">Reserva</h3>
+            <p class="text-body-secondary mb-0">Escoge un día disponible y envía tu solicitud.</p>
+          </li>
+
+          <li class="col">
+            <i class="bi bi-bell fs-2 text-primary" aria-hidden="true"></i>
+            <h3 class="mt-2">Haz seguimiento</h3>
+            <p class="text-body-secondary mb-0">Consulta si está pendiente, aprobada o entregada.</p>
+          </li>
+
+        </ol>
+
+        <p class="text-center mt-4 mb-0"><a class="btn btn-outline-primary" href="como-funciona.html">Ver cómo funciona</a></p>
+      
+      </section>
+
+    </div>
+
+    <!-- 6) CTA -->
+
+    <section class="bg-primary-subtle py-5 text-center">
+
+      <div class="container">
+        <h2>Encuentra tu próximo coche</h2>
+        <p>Consulta los vehículos disponibles y su cuota mensual.</p>
+        <a class="btn btn-primary btn-lg" href="catalogo.html">Ver catálogo</a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer id="contacto" class="bg-body-tertiary border-top pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-12 col-md-6 col-lg-5">
+          <img class="mb-3" src="img/logo.svg" alt="Vinalocar" width="184" height="50">
+          <p class="text-body-secondary">Renting de vehículos de 12 a 48 meses, con cuotas claras y disponibilidad real.</p>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-3">
+          <h2 class="h3">Enlaces</h2>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html">Inicio</a></li>
+            <li class="mb-2"><a href="catalogo.html">Catálogo</a></li>
+            <li class="mb-2"><a href="como-funciona.html">Cómo funciona</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-md-12 col-lg-4">
+          <h2 class="h3">Contacto</h2>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Elche Parque Empresarial (Alicante)</li>
+            <li class="mb-2"><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:info@vinalocar.example">info@vinalocar.example</a></li>
+          </ul>
+          <div class="d-flex gap-3 fs-4">
+            <a href="https://www.instagram.com/" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+      </div>
+      <p class="border-top text-body-secondary small mt-4 mb-0 pt-3">© 2026 Vinalocar. Proyecto académico con datos ficticios.</p>
+    </div>
+    
+  </footer>
+
+  <!-- VENTANA DE INICIO DE SESIÓN (no funciona, solamente es visual) -->
+
+  <div class="modal fade" id="modalSesion" tabindex="-1" aria-labelledby="tituloSesion" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h3" id="tituloSesion">Iniciar sesión</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <form class="modal-body">
+          <div class="mb-3">
+            <label class="form-label" for="correoSesion">Correo electrónico</label>
+            <input class="form-control" type="email" id="correoSesion" autocomplete="email">
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="claveSesion">Contraseña</label>
+            <input class="form-control" type="password" id="claveSesion" autocomplete="current-password">
+          </div>
+          <button class="btn btn-primary w-100" type="button" data-bs-dismiss="modal">Entrar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript propio de Bootstrap. Necesario para el carousel y el menú móvil -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
