@@ -50,7 +50,7 @@ Fuente: apartado 3 y Anexo D del documento de la Fase 4A (PR-01 a PR-17) y apart
 | PR-25 | Clic en un día pasado (REQ-04 · G.05) | Pulsar el 10 de diciembre de 2026 | No se selecciona; aparece un aviso: fecha ya pasada | No se selecciona y aparece el aviso «Fecha ya pasada» | Superada | 27/12/2026 |  |
 | PR-26 | Cambio de selección (REQ-01 · G.05) | Pulsar el 7 y después el 20 de enero de 2027, con la consola abierta | Solo queda seleccionado el 20; el campo cambia al 20/01/2027; se muestran 2 franjas libres; la consola muestra los dos mensajes | Solo queda seleccionado el 20; el campo muestra 20/01/2027; salen 2 franjas libres (09:00-10:00 y 11:00-12:00); la consola muestra los dos mensajes, sin errores | Superada | 27/12/2026 |  |
 | PR-27 | Resaltado al pasar el ratón (REQ-01 · G.05) | Con el 20 de enero seleccionado, pasar el ratón por el 21, el 20, el 14 y el 9 | Solo se resalta el 21; el 20 conserva su color de selección; el 14 y el 9 no cambian | Solo se resalta el 21; el 20 conserva su color de selección; el 14 y el 9 no cambian | Superada | 27/12/2026 |  |
-| PR-28 | Apertura sin servidor (REQ-15 · G.05) | Descomprimir el ZIP en otra carpeta, abrir reserva.html con doble clic y revisar la consola | El calendario funciona y la consola no muestra errores | — | Pendiente |  |  |
+| PR-28 | Apertura sin servidor (REQ-15 · G.05) | Descomprimir el ZIP en otra carpeta, abrir reserva.html con doble clic y revisar la consola | El calendario funciona y la consola no muestra errores | El calendario funciona al abrir reserva.html con doble clic desde la carpeta descomprimida y la consola no muestra errores | Superada | 27/12/2026 |  |
 
 ## 2. Historial de ejecuciones (solo se añaden filas)
 
@@ -66,4 +66,4 @@ Fuente: apartado 3 y Anexo D del documento de la Fase 4A (PR-01 a PR-17) y apart
 | PR-25 | 27/12/2026 | Local, Chrome | No se selecciona y aparece el aviso «Fecha ya pasada» | Superada |  | |
 | PR-26 | 27/12/2026 | Local, Chrome | Solo queda seleccionado el 20; el campo muestra 20/01/2027; salen 2 franjas libres (09:00-10:00 y 11:00-12:00); la consola muestra los dos mensajes, sin errores | Superada |  | |
 | PR-27 | 27/12/2026 | Local, Chrome | Solo se resalta el 21; el 20 conserva su color de selección; el 14 y el 9 no cambian | Superada |  | |
-| PR-28 | | | | | | |
+| PR-28 | 27/12/2026 | Local, Chrome | El calendario funciona al abrir reserva.html con doble clic desde la carpeta descomprimida y la consola no muestra errores | Superada |  | |
