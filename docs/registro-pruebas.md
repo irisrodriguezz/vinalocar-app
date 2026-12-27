@@ -1,8 +1,8 @@
 # Registro de pruebas y comprobaciones
 
-Fuente: apartado 3 y Anexo D del documento de la Fase 4A.
+Fuente: apartado 3 y Anexo D del documento de la Fase 4A (PR-01 a PR-17) y apartado 3 de la Fase 5B (PR-18 a PR-28).
 
-**Ninguna prueba se ha ejecutado todavía:** las funcionalidades no están implementadas, por lo que todas figuran como **Pendiente** y sin resultado obtenido.
+**Estado actual:** las pruebas PR-18 a PR-28 corresponden al calendario de disponibilidad (Fase 5B), que ya está implementado. Las PR-01 a PR-17 siguen como **Pendiente** porque sus funcionalidades aún no lo están.
 
 ## Reglas de uso
 
@@ -13,6 +13,8 @@ Fuente: apartado 3 y Anexo D del documento de la Fase 4A.
 - PR-14 a PR-17 son un primer borrador de procedimiento; se detallarán al acercarse la tarea que las ejecuta.
 
 ## 1. Catálogo de pruebas y estado actual
+
+### 1.1. Pruebas generales del proyecto
 
 | ID prueba | Funcionalidad / requisito | Procedimiento | Resultado esperado | Resultado obtenido | Estado | Fecha | Evidencia / incidencia |
 |---|---|---|---|---|---|---|---|
@@ -34,8 +36,34 @@ Fuente: apartado 3 y Anexo D del documento de la Fase 4A.
 | PR-16 | Recorrido funcional completo por rol, del catálogo a «Mis reservas» (REQ-18) | Recorrer en el navegador cada rol (Cliente, Gestor y Administrador) con un guion de pasos, del catálogo a «Mis reservas». | Recorrido completo por rol sin errores; evidencia por rol. | — | Pendiente |  |  |
 | PR-17 | Revisión de arquitectura y calidad del código con lista de control (REQ-12) | Revisar con lista de control: capas (modelos, controladores, Form Requests, servicios), HTML/CSS/JS separados y comentarios en solapamientos y simulador. | Lista de control completa sin incumplimientos; enlace a los archivos revisados. | — | Pendiente |  |  |
 
+### 1.2. F5B - DWEC: Calendario de disponibilidad de reservas
+
+| ID prueba | Funcionalidad / requisito | Procedimiento | Resultado esperado | Resultado obtenido | Estado | Fecha | Evidencia / incidencia |
+|---|---|---|---|---|---|---|---|
+| PR-18 | Febrero bisiesto (REQ-01 · G.05) | Elegir febrero y 2028 en los desplegables | 29 días; el día 1 cae en martes | Se muestran 29 días y el 1 cae en martes | Superada | 27/12/2026 |  |
+| PR-19 | Febrero no bisiesto (REQ-01 · G.05) | Elegir febrero y 2027 en los desplegables | 28 días en 4 filas; el día 1 cae en lunes | Se muestran 28 días en 4 filas y el 1 cae en lunes | Superada | 27/12/2026 |  |
+| PR-20 | Mes que empieza en domingo (REQ-01 · G.05) | Elegir agosto y 2027 | El día 1 aparece en la columna D, con 6 huecos delante; 31 días | El día 1 aparece en domingo, con 6 huecos delante; se muestran 31 días | Superada | 27/12/2026 |  |
+| PR-21 | Mes que empieza en lunes (REQ-01 · G.05) | Elegir marzo y 2027 | El día 1 aparece en la columna L, sin huecos delante; 31 días | El día 1 aparece en lunes, sin huecos delante; se muestran 31 días | Superada | 27/12/2026 |  |
+| PR-22 | Paso de diciembre a enero (REQ-01 · G.05) | En diciembre de 2026, pulsar la flecha derecha y después la izquierda | Pasa a enero de 2027 y vuelve a diciembre de 2026; los desplegables se actualizan | Pasa a enero de 2027 y vuelve a diciembre de 2026; los desplegables se actualizan | Superada | 27/12/2026 |  |
+| PR-23 | Clic en un día completo (REQ-01, REQ-04 · G.05) | Seleccionar el 7 de enero de 2027 y después pulsar el 14 | El 14 no se selecciona, el 7 sigue seleccionado y aparece un aviso: completo | El 14 no se selecciona, el 7 sigue seleccionado y aparece el aviso de día completo | Superada | 27/12/2026 |  |
+| PR-24 | Clic en un festivo (REQ-01, REQ-04 · G.05) | Pulsar el 6 de enero de 2027 | No se selecciona; aparece un aviso: festivo, Reyes | No se selecciona y aparece el aviso «Festivo: Reyes» | Superada | 27/12/2026 |  |
+| PR-25 | Clic en un día pasado (REQ-04 · G.05) | Pulsar el 10 de diciembre de 2026 | No se selecciona; aparece un aviso: fecha ya pasada | No se selecciona y aparece el aviso «Fecha ya pasada» | Superada | 27/12/2026 |  |
+| PR-26 | Cambio de selección (REQ-01 · G.05) | Pulsar el 7 y después el 20 de enero de 2027, con la consola abierta | Solo queda seleccionado el 20; el campo cambia al 20/01/2027; se muestran 2 franjas libres; la consola muestra los dos mensajes | Solo queda seleccionado el 20; el campo muestra 20/01/2027; salen 2 franjas libres (09:00-10:00 y 11:00-12:00); la consola muestra los dos mensajes, sin errores | Superada | 27/12/2026 |  |
+| PR-27 | Resaltado al pasar el ratón (REQ-01 · G.05) | Con el 20 de enero seleccionado, pasar el ratón por el 21, el 20, el 14 y el 9 | Solo se resalta el 21; el 20 conserva su color de selección; el 14 y el 9 no cambian | Solo se resalta el 21; el 20 conserva su color de selección; el 14 y el 9 no cambian | Superada | 27/12/2026 |  |
+| PR-28 | Apertura sin servidor (REQ-15 · G.05) | Descomprimir el ZIP en otra carpeta, abrir reserva.html con doble clic y revisar la consola | El calendario funciona y la consola no muestra errores | — | Pendiente |  |  |
+
 ## 2. Historial de ejecuciones (solo se añaden filas)
 
 | ID prueba | Fecha | Entorno | Resultado obtenido | Estado (Superada / Fallida) | Evidencia | Incidencia |
 |---|---|---|---|---|---|---|
-| PR-xx | | | | | | |
+| PR-18 | 27/12/2026 | Local, Chrome | Se muestran 29 días y el 1 cae en martes | Superada |  | |
+| PR-19 | 27/12/2026 | Local, Chrome | Se muestran 28 días en 4 filas y el 1 cae en lunes | Superada |  | |
+| PR-20 | 27/12/2026 | Local, Chrome | El día 1 aparece en domingo, con 6 huecos delante; se muestran 31 días | Superada |  | |
+| PR-21 | 27/12/2026 | Local, Chrome | El día 1 aparece en lunes, sin huecos delante; se muestran 31 días | Superada |  | |
+| PR-22 | 27/12/2026 | Local, Chrome | Pasa a enero de 2027 y vuelve a diciembre de 2026; los desplegables se actualizan | Superada |  | |
+| PR-23 | 27/12/2026 | Local, Chrome | El 14 no se selecciona, el 7 sigue seleccionado y aparece el aviso de día completo | Superada |  | |
+| PR-24 | 27/12/2026 | Local, Chrome | No se selecciona y aparece el aviso «Festivo: Reyes» | Superada |  | |
+| PR-25 | 27/12/2026 | Local, Chrome | No se selecciona y aparece el aviso «Fecha ya pasada» | Superada |  | |
+| PR-26 | 27/12/2026 | Local, Chrome | Solo queda seleccionado el 20; el campo muestra 20/01/2027; salen 2 franjas libres (09:00-10:00 y 11:00-12:00); la consola muestra los dos mensajes, sin errores | Superada |  | |
+| PR-27 | 27/12/2026 | Local, Chrome | Solo se resalta el 21; el 20 conserva su color de selección; el 14 y el 9 no cambian | Superada |  | |
+| PR-28 | | | | | | |
